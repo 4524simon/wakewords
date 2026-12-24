@@ -2,7 +2,7 @@
   "type": "micro",
   "wake_word": "Hey Rick",
   "author": "Custom",
-  "website": "",
+  "website": "https://github.com/4524simon/wakewords",
   "model": "hey_rick.tflite",
   "trained_languages": ["en"],
   "version": 2,
